@@ -10,4 +10,5 @@ def entropy_node(y: list[int]) -> float:
     print(f"Counrs per class: {counts}")
     
     prob = counts / len(y)
+    print(f"Prob per class: {prob}")
     return float(np.average(-np.log2(prob), weights=prob))
